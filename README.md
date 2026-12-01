@@ -22,20 +22,3 @@
 ### About me
 
 Sou estudante de Ciência da Computação na PUC Goiás e estagiário de TI na GoiásFomento, onde atuo com automação de processos, dados e IA aplicada. Pela [MGLabs](https://mglabss.netlify.app/), desenvolvo sites e aplicações para clientes. Também construo produtos próprios, como o [Salvaeh](https://salvaeh.vercel.app/), com foco em interfaces claras e soluções para o dia a dia.
-
-### Tecnologias e ferramentas
-
-Utilizadas em projetos, no estágio e nos estudos.
-
-| Área | Tecnologias |
-| --- | --- |
-| Linguagens e marcação | TypeScript · JavaScript · Python · C · Java · Swift · SQL · HTML · CSS |
-| Front-end | React · Next.js · Vite · Tailwind CSS · GSAP · Motion |
-| Back-end | Node.js · Express · Flask · Gunicorn · Better Auth |
-| Mobile | Capacitor · SwiftUI · React Native · Expo |
-| Dados | PostgreSQL · Supabase · SQLite · Neon · Drizzle ORM · pgvector |
-| Testes e integração contínua | Vitest · Playwright · GitHub Actions |
-| Infraestrutura e deploy | Docker · Docker Compose · Vercel · Netlify · Render |
-| Desenvolvimento e design | Git · GitHub · VS Code · Xcode · npm · Postman · Figma |
-| IA e automação | ChatGPT · Codex · Claude Code · Google Gemini · Google AI Studio · MCP |
-| Produtividade | Excel · Word · PowerPoint · Power BI (introdutório) · LaTeX · Obsidian · Excalidraw |
