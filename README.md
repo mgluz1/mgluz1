@@ -2,20 +2,19 @@
   <img src="./assets/banner-miguel-luz.png" alt="Miguel Fernando Luz — Web Development, AI & Automation" width="100%">
 </p>
 
-# Miguel Luz
+<p align="center">
+  <em>Desenvolvedor Web · Automação &amp; IA · Goiânia, Brasil</em>
+</p>
 
-Desenvolvimento web · Automação · IA
+<p align="center">
+  <code>TypeScript</code> · <code>React</code> · <code>Next.js</code> · <code>Tailwind CSS</code><br/>
+  <code>Node.js</code> · <code>Python</code> · <code>PostgreSQL</code> · <code>Supabase</code>
+</p>
 
-Estudante de Ciência da Computação na PUC Goiás e estagiário de TI na GoiásFomento, com atuação em automação de processos, dados e IA aplicada. Desenvolvo sites e aplicações para clientes pela [MGLabs](https://mglabss.netlify.app/).
-
-### Tecnologias
-
-TypeScript · React · Next.js · Tailwind CSS · Node.js · Python · PostgreSQL · Supabase
-
-### Projetos em destaque
-
-- **[Salvaeh](https://salvaeh.vercel.app/)** — Aplicação para salvar e organizar links e notas com assistência de IA. Em desenvolvimento.
-- **[Controller](https://miguelluz.netlify.app/#projeto-controller)** — Sistema para acompanhar publicações judiciais pela API do DJEN, com busca, filtros e histórico.
-- **[HM2 Aviation](https://hm2aviation.com.br/)** e **[Moraes Luz Advocacia](https://moraesluzadv.com/)** — Sites publicados para clientes de aviação executiva e advocacia.
-
-[Portfólio](https://miguelluz.netlify.app/) · [Currículo](https://miguelluz.netlify.app/curriculo/) · [LinkedIn](https://www.linkedin.com/in/miguelluz19/) · [E-mail](mailto:miguelmluz777@gmail.com)
+<p align="center">
+  <a href="https://miguelluz.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-064E3B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfólio de Miguel Luz"></a>
+  <a href="https://mglabss.netlify.app/"><img src="https://img.shields.io/badge/MGLabs-1B4332?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="MGLabs"></a>
+  <a href="https://www.linkedin.com/in/miguelluz19/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn de Miguel Luz"></a>
+  <a href="https://miguelluz.netlify.app/curriculo/"><img src="https://img.shields.io/badge/Curr%C3%ADculo-334155?style=for-the-badge" alt="Currículo de Miguel Luz"></a>
+  <a href="mailto:miguelmluz777@gmail.com"><img src="https://img.shields.io/badge/E--mail-1B2632?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail para Miguel Luz"></a>
+</p>
