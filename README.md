@@ -8,7 +8,7 @@
 
 <p align="center">
   <code>TypeScript</code> · <code>React</code> · <code>Next.js</code> · <code>Tailwind CSS</code><br/>
-  <code>Node.js</code> · <code>Python</code> · <code>PostgreSQL</code> · <code>Supabase</code>
+  <code>Node.js</code> · <code>Python</code> · <code>PostgreSQL</code> 
 </p>
 
 <p align="center">
