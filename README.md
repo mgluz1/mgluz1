@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>Desenvolvedor Web · Automação &amp; IA · Goiânia, Brasil</em>
+  <em>Desenvolvedor · Automação &amp; IA · Goiânia, Brasil</em>
 </p>
 
 <p align="center">
